@@ -13,8 +13,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Ekstrak ZIP proyek
-        run: unzip -o "$(ls *.zip | head -n 1)"
+      - name: Ekstrak ZIP proyek (jika ada)
+        run: |
+          if ls *.zip >/dev/null 2>&1; then
+            unzip -o "$(ls *.zip | head -n 1)"
+          fi
 
       - uses: actions/setup-java@v4
         with:
