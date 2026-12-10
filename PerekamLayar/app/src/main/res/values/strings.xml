@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Perekam Layar</string>
+    <string name="subtitle">Rekam layar HP dengan mudah</string>
+
+    <string name="btn_record">REKAM</string>
+    <string name="btn_stop">STOP</string>
+    <string name="btn_stop_notif">Stop</string>
+    <string name="btn_pause">Jeda</string>
+    <string name="btn_resume">Lanjut</string>
+
+    <string name="status_idle">Siap merekam</string>
+    <string name="status_countdown">Bersiap…</string>
+    <string name="status_recording">● Sedang merekam</string>
+    <string name="status_paused">Dijeda</string>
+
+    <string name="settings_title">Pengaturan</string>
+    <string name="quality_label">Kualitas video</string>
+    <string name="q720">720p</string>
+    <string name="q1080">1080p</string>
+    <string name="qnative">Asli</string>
+    <string name="fps_label">Frame rate</string>
+    <string name="fps30">30 fps</string>
+    <string name="fps60">60 fps</string>
+    <string name="mic_label">Rekam suara mikrofon</string>
+    <string name="countdown_label">Hitung mundur 3 detik</string>
+
+    <string name="recordings_title">Hasil Rekaman</string>
+    <string name="folder_hint">Tersimpan di folder Movies/PerekamLayar (muncul juga di Galeri)</string>
+    <string name="empty_recordings">Belum ada rekaman. Tekan REKAM untuk mulai.</string>
+    <string name="more_options">Opsi lainnya</string>
+
+    <string name="share">Bagikan</string>
+    <string name="share_title">Bagikan rekaman</string>
+    <string name="delete">Hapus</string>
+    <string name="cancel">Batal</string>
+    <string name="dlg_delete_title">Hapus rekaman?</string>
+    <string name="dlg_delete_msg">%1$s akan dihapus permanen.</string>
+
+    <string name="msg_capture_denied">Izin merekam layar dibatalkan</string>
+    <string name="msg_mic_denied">Izin mikrofon ditolak, video direkam tanpa suara</string>
+    <string name="msg_storage_denied">Izin penyimpanan diperlukan untuk menyimpan video</string>
+    <string name="msg_not_supported">Perangkat ini tidak mendukung perekaman layar</string>
+    <string name="msg_saved">Rekaman disimpan di Movies/PerekamLayar</string>
+    <string name="msg_deleted">Rekaman dihapus</string>
+    <string name="msg_delete_failed">Gagal menghapus rekaman</string>
+    <string name="msg_action_failed">Perintah gagal dijalankan</string>
+    <string name="msg_no_player">Tidak ada aplikasi pemutar video</string>
+    <string name="msg_start_failed">Gagal mulai merekam: %1$s</string>
+    <string name="msg_record_failed">Rekaman gagal disimpan (terlalu singkat?)</string>
+
+    <string name="notif_channel">Perekaman layar</string>
+    <string name="notif_preparing">Menyiapkan perekaman…</string>
+    <string name="notif_countdown">Mulai merekam dalam %1$d…</string>
+    <string name="notif_recording">Sedang merekam layar</string>
+    <string name="notif_paused">Perekaman dijeda</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="record_red">#E53935</color>
+    <color name="stop_dark">#37474F</color>
+    <color name="brand_primary">#D32F2F</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="icon_bg">#1E2A38</color>
+    <color name="thumb_bg">#26323F</color>
+</resources>
